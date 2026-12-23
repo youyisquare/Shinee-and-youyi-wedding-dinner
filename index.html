@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shinee Lim &amp; Quek You Yi | Wedding Dinner Invitation</title>
+
+  <!-- Google Fonts: Playfair Display, Cormorant Garamond, Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Theme Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            fairway: '#1B4332',
+            forest: '#0F291E',
+            champagne: '#C9A96E',
+            'champagne-light': '#DFC798',
+            'champagne-dark': '#A8864A',
+            ivory: '#FAF8F5',
+            parchment: '#F3EFE6',
+            burgundy: '#5C1622',
+            merlot: '#7D1D2D',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Montserrat"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'gold-sm': '0 4px 20px -2px rgba(201, 169, 110, 0.14)',
+            'gold-md': '0 10px 35px -5px rgba(15, 41, 30, 0.12), 0 4px 12px -2px rgba(201, 169, 110, 0.16)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Subtle background pattern for luxury country club texture */
+    .hero-pattern {
+      background-color: #0F291E;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(27, 67, 50, 0.85) 0%, rgba(15, 41, 30, 0.98) 70%),
+        radial-gradient(rgba(201, 169, 110, 0.08) 1px, transparent 1px);
+      background-size: 100% 100%, 28px 28px;
+    }
+
+    /* Subtle editorial photo zoom on hover */
+    .gallery-img {
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gallery-card:hover .gallery-img {
+      transform: scale(1.04);
+    }
+
+    /* Subtle gold hairline divider */
+    .gold-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, #C9A96E 50%, transparent 100%);
+    }
+
+    /* Scroll reveal animation classes */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF8F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C9A96E;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+
+<body class="bg-ivory text-forest font-sans antialiased selection:bg-champagne/30 selection:text-forest overflow-x-hidden">
+
+  <!-- =====================================================================
+       STICKY MINIMALIST NAVIGATION BAR
+  ====================================================================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-forest/85 backdrop-blur-md border-b border-champagne/20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand Monogram -->
+        <a href="#top" class="flex items-center gap-2.5 group">
+          <span class="w-9 h-9 rounded-full border border-champagne/70 flex items-center justify-center font-display text-sm tracking-wider text-champagne group-hover:bg-champagne group-hover:text-forest transition-colors">
+            S&amp;Y
+          </span>
+          <span class="hidden sm:inline-block font-serif text-lg tracking-widest text-ivory/90 uppercase">
+            17 . 07 . 2027
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.2em] text-ivory/85 font-medium">
+          <a href="#vibe" class="hover:text-champagne transition-colors py-2">The Vibe</a>
+          <a href="#details" class="hover:text-champagne transition-colors py-2">Course Details</a>
+          <a href="#gallery" class="hover:text-champagne transition-colors py-2">Gallery</a>
+          <a href="#scorecard" class="hover:text-champagne transition-colors py-2">Scorecard</a>
+          <a href="#rsvp" class="hover:text-champagne transition-colors py-2">RSVP</a>
+          <a href="#guestbook" class="hover:text-champagne transition-colors py-2">Guestbook</a>
+        </nav>
+
+        <!-- Quick RSVP Button (Desktop & Mobile) -->
+        <div class="flex items-center gap-3">
+          <a
+            href="https://forms.gle/oXGQx4vPp1KKDdEU9"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2 rounded-full border border-champagne text-champagne hover:bg-champagne hover:text-forest text-xs uppercase tracking-[0.18em] font-medium transition-all duration-300"
+          >
+            RSVP Now
+          </a>
+          <!-- Mobile Menu Toggle -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            class="md:hidden p-2 rounded-lg text-champagne hover:bg-fairway/60 focus:outline-none"
+          >
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-forest/95 border-t border-champagne/20 px-6 py-4 space-y-3 text-xs uppercase tracking-[0.2em] text-ivory/90">
+      <a href="#vibe" class="mobile-nav-link block py-2 hover:text-champagne transition-colors">The Vibe</a>
+      <a href="#details" class="mobile-nav-link block py-2 hover:text-champagne transition-colors">Course Details</a>
+      <a href="#gallery" class="mobile-nav-link block py-2 hover:text-champagne transition-colors">Gallery</a>
+      <a href="#scorecard" class="mobile-nav-link block py-2 hover:text-champagne transition-colors">Scorecard</a>
+      <a href="#rsvp" class="mobile-nav-link block py-2 hover:text-champagne transition-colors">RSVP</a>
+      <a href="#guestbook" class="mobile-nav-link block py-2 hover:text-champagne transition-colors">Guestbook</a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       1. HERO SECTION
+  ====================================================================== -->
+  <section id="top" class="hero-pattern relative min-h-screen flex items-center justify-center pt-24 pb-20 px-4 sm:px-6 text-center text-ivory overflow-hidden">
+    <!-- Atmospheric Hero Backdrop Photo (104.jpg - Twin Driving Range Swing) -->
+    <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden">
+      <img
+        src="104.jpg"
+        data-photo="104.jpg"
+        alt="Shinee and You Yi swinging together at the driving range"
+        class="w-full h-full object-cover object-center opacity-25 scale-105"
+        onerror="this.style.opacity='0'; window.__onLocalPhotoMissing && window.__onLocalPhotoMissing();"
+      />
+      <div class="absolute inset-0 bg-gradient-to-b from-forest/85 via-forest/70 to-forest/95"></div>
+    </div>
+
+    <!-- Decorative corner accents -->
+    <div class="pointer-events-none absolute inset-4 sm:inset-8 border border-champagne/20 rounded-2xl z-[1]"></div>
+    <div class="pointer-events-none absolute inset-6 sm:inset-10 border border-champagne/10 rounded-xl z-[1]"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto flex flex-col items-center">
+
+      <!-- Custom Champagne Gold Golf Crest SVG (Crossed Clubs, Golf Ball, Laurel Wreath) -->
+      <div class="mb-6 reveal">
+        <svg class="w-32 h-32 sm:w-36 sm:h-36 mx-auto drop-shadow-md" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Golf Crest Emblem">
+          <!-- Outer Laurel Wreath Left -->
+          <path d="M52 146C28 128 18 96 26 64C30 48 40 34 54 24" stroke="#C9A96E" stroke-width="1.5" stroke-linecap="round" />
+          <!-- Left Laurel Leaves -->
+          <path d="M36 126C26 124 20 116 22 108C30 110 36 117 36 126Z" fill="#C9A96E" fill-opacity="0.85" />
+          <path d="M27 104C18 100 14 91 18 83C26 87 30 95 27 104Z" fill="#C9A96E" fill-opacity="0.85" />
+          <path d="M25 80C17 74 16 64 21 57C28 63 30 72 25 80Z" fill="#C9A96E" fill-opacity="0.85" />
+          <path d="M32 56C26 48 28 39 35 34C40 41 39 50 32 56Z" fill="#C9A96E" fill-opacity="0.85" />
+
+          <!-- Outer Laurel Wreath Right -->
+          <path d="M128 146C152 128 162 96 154 64C150 48 140 34 126 24" stroke="#C9A96E" stroke-width="1.5" stroke-linecap="round" />
+          <!-- Right Laurel Leaves -->
+          <path d="M144 126C154 124 160 116 158 108C150 110 144 117 144 126Z" fill="#C9A96E" fill-opacity="0.85" />
+          <path d="M153 104C162 100 166 91 162 83C154 87 150 95 153 104Z" fill="#C9A96E" fill-opacity="0.85" />
+          <path d="M155 80C163 74 164 64 159 57C152 63 150 72 155 80Z" fill="#C9A96E" fill-opacity="0.85" />
+          <path d="M148 56C154 48 152 39 145 34C140 41 141 50 148 56Z" fill="#C9A96E" fill-opacity="0.85" />
+
+          <!-- Bottom Ribbon Knot -->
+          <path d="M68 152C78 146 102 146 112 152" stroke="#C9A96E" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="90" cy="148" r="2.5" fill="#C9A96E" />
+
+          <!-- Crossed Golf Club 1 (Top-Left to Bottom-Right) -->
+          <line x1="56" y1="54" x2="120" y2="124" stroke="#DFC798" stroke-width="2.2" stroke-linecap="round" />
+          <!-- Club Head 1 (Bottom Right) -->
+          <path d="M118 122L127 131C130 134 136 132 138 128C139 125 136 122 131 121L122 119" fill="#C9A96E" />
+
+          <!-- Crossed Golf Club 2 (Top-Right to Bottom-Left) -->
+          <line x1="124" y1="54" x2="60" y2="124" stroke="#DFC798" stroke-width="2.2" stroke-linecap="round" />
+          <!-- Club Head 2 (Bottom Left) -->
+          <path d="M62 122L53 131C50 134 44 132 42 128C41 125 44 122 49 121L58 119" fill="#C9A96E" />
+
+          <!-- Golf Ball at Top Center -->
+          <circle cx="90" cy="46" r="16" fill="#0F291E" stroke="#C9A96E" stroke-width="1.8" />
+          <!-- Golf Ball Dimples -->
+          <circle cx="84" cy="41" r="1.3" fill="#C9A96E" />
+          <circle cx="90" cy="39" r="1.3" fill="#C9A96E" />
+          <circle cx="96" cy="41" r="1.3" fill="#C9A96E" />
+          <circle cx="81" cy="47" r="1.3" fill="#C9A96E" />
+          <circle cx="87" cy="46" r="1.3" fill="#C9A96E" />
+          <circle cx="93" cy="46" r="1.3" fill="#C9A96E" />
+          <circle cx="99" cy="47" r="1.3" fill="#C9A96E" />
+          <circle cx="85" cy="52" r="1.3" fill="#C9A96E" />
+          <circle cx="91" cy="53" r="1.3" fill="#C9A96E" />
+          <circle cx="96" cy="52" r="1.3" fill="#C9A96E" />
+        </svg>
+      </div>
+
+      <!-- Taglines -->
+      <p class="reveal text-xs sm:text-sm uppercase tracking-[0.3em] text-champagne font-medium mb-2">
+        Together With Their Families
+      </p>
+      <p class="reveal font-serif italic text-lg sm:text-xl text-champagne-light/90 mb-6">
+        &ldquo;Teeing Off Forever&rdquo;
+      </p>
+
+      <!-- Couple Names -->
+      <h1 class="reveal font-display text-4xl sm:text-6xl md:text-7xl font-medium tracking-wide text-ivory leading-tight mb-5">
+        Shinee Lim
+        <span class="block sm:inline font-serif italic text-champagne font-normal text-3xl sm:text-5xl mx-2 my-1">&amp;</span>
+        Quek You Yi
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="reveal font-serif text-xl sm:text-2xl text-ivory/85 max-w-2xl leading-relaxed mb-8">
+        A Golf Social &amp; Wedding Celebration
+      </p>
+
+      <!-- Key Details Bar -->
+      <div class="reveal w-full max-w-3xl border-y border-champagne/35 py-4 px-4 mb-10 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm uppercase tracking-[0.18em] text-champagne-light">
+        <span>Saturday, 17 July 2027</span>
+        <span class="hidden sm:inline text-champagne/50">&bull;</span>
+        <span>7:00 PM</span>
+        <span class="hidden sm:inline text-champagne/50">&bull;</span>
+        <span>Hidden Castle Golf Club, Furama Riverfront</span>
+      </div>
+
+      <!-- Live Countdown Timer (Target: July 17, 2027 19:00:00 GMT+8) -->
+      <div class="reveal w-full max-w-xl mb-11">
+        <p class="text-[11px] uppercase tracking-[0.28em] text-ivory/60 mb-4">Countdown to Tee-Off</p>
+        <div id="countdown-grid" class="grid grid-cols-4 gap-3 sm:gap-5">
+          <div class="bg-fairway/45 backdrop-blur-sm border border-champagne/40 rounded-xl py-4 px-2 shadow-gold-sm">
+            <div id="cd-days" class="font-display text-2xl sm:text-4xl text-champagne font-medium">000</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-ivory/75 mt-1">Days</div>
+          </div>
+          <div class="bg-fairway/45 backdrop-blur-sm border border-champagne/40 rounded-xl py-4 px-2 shadow-gold-sm">
+            <div id="cd-hours" class="font-display text-2xl sm:text-4xl text-champagne font-medium">00</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-ivory/75 mt-1">Hours</div>
+          </div>
+          <div class="bg-fairway/45 backdrop-blur-sm border border-champagne/40 rounded-xl py-4 px-2 shadow-gold-sm">
+            <div id="cd-minutes" class="font-display text-2xl sm:text-4xl text-champagne font-medium">00</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-ivory/75 mt-1">Minutes</div>
+          </div>
+          <div class="bg-fairway/45 backdrop-blur-sm border border-champagne/40 rounded-xl py-4 px-2 shadow-gold-sm">
+            <div id="cd-seconds" class="font-display text-2xl sm:text-4xl text-champagne font-medium">00</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-ivory/75 mt-1">Seconds</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Primary CTA Button -->
+      <div class="reveal">
+        <a
+          href="https://forms.gle/oXGQx4vPp1KKDdEU9"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-champagne hover:bg-champagne-light text-forest font-semibold text-xs sm:text-sm uppercase tracking-[0.22em] shadow-gold-md transition-all duration-300 hover:-translate-y-0.5"
+        >
+          <span>Confirm Your Attendance</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       1.5. THE FORMAT & VIBE HIGHLIGHT SECTION
+  ====================================================================== -->
+  <section id="vibe" class="py-16 sm:py-24 px-4 sm:px-6 bg-parchment border-y border-champagne/30">
+    <div class="max-w-6xl mx-auto">
+      <div class="reveal bg-white rounded-3xl border border-champagne/45 shadow-gold-md p-8 sm:p-12 md:p-14 relative overflow-hidden">
+        <!-- Subtle top accent bar -->
+        <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-forest via-champagne to-forest"></div>
+
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <p class="text-xs uppercase tracking-[0.3em] text-champagne-dark font-semibold mb-3">The Format &amp; Vibe</p>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-forest font-medium mb-4">
+            Not Your Traditional Sit-Down Dinner
+          </h2>
+          <div class="gold-divider w-32 mx-auto mb-6"></div>
+          <p class="font-serif text-lg sm:text-xl text-forest/80 leading-relaxed">
+            Skip the stiff assigned seating and formal banquet courses&mdash;we&rsquo;re celebrating our marriage with a relaxed, free-and-easy <strong class="text-forest font-semibold">social gathering</strong>! Grab a plate whenever you&rsquo;re hungry, mingle with friends and family, and step up to the <strong class="text-forest font-semibold">indoor screen golf simulators</strong> for a few fun swings.
+          </p>
+        </div>
+
+        <!-- Four Editorial Highlights -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pt-2">
+          <!-- Highlight 1: Screen Golf -->
+          <div class="bg-ivory/80 rounded-2xl border border-champagne/30 p-6 text-center">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-fairway/10 border border-champagne/40 flex items-center justify-center text-fairway">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 20l5-14 7 3-5 4M6 20h12" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl text-forest mb-2">Play Screen Golf</h3>
+            <p class="text-sm text-forest/75 leading-relaxed">
+              Indoor golf bays are open all evening for everyone&mdash;first-timers and seasoned players alike. Clubs are provided!
+            </p>
+          </div>
+
+          <!-- Highlight 2: Halal Buffet -->
+          <div class="bg-ivory/80 rounded-2xl border border-champagne/30 p-6 text-center">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-fairway/10 border border-champagne/40 flex items-center justify-center text-fairway">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 15h16M6 15a6 6 0 0112 0M12 7v2M5 19h14" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl text-forest mb-2">Halal Buffet Spread</h3>
+            <p class="text-sm text-forest/75 leading-relaxed">
+              Food is served <strong class="text-forest font-semibold">buffet-style and is Halal-certified</strong>, so you can dine freely at your own pace.
+            </p>
+          </div>
+
+          <!-- Highlight 3: Bar & Drinks -->
+          <div class="bg-ivory/80 rounded-2xl border border-champagne/30 p-6 text-center">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-fairway/10 border border-champagne/40 flex items-center justify-center text-fairway">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8M12 17v4M7 4h10l-1 6a4 4 0 01-8 0L7 4z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl text-forest mb-2">Drinks &amp; Bar</h3>
+            <p class="text-sm text-forest/75 leading-relaxed">
+              Please note that <strong class="text-forest font-semibold">alcohol will be served</strong> at the bar alongside a full selection of non-alcoholic refreshments.
+            </p>
+          </div>
+
+          <!-- Highlight 4: Live DJ Set -->
+          <div class="bg-ivory/80 rounded-2xl border border-champagne/30 p-6 text-center">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-fairway/10 border border-champagne/40 flex items-center justify-center text-fairway">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19a3 3 0 11-6 0 3 3 0 016 0zm12-3a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-xl text-forest mb-2">Live DJ Set</h3>
+            <p class="text-sm text-forest/75 leading-relaxed">
+              We&rsquo;re bringing in a <strong class="text-forest font-semibold">live DJ spinning for 2 hours</strong> to set the mood and keep the celebration energy flowing.
+            </p>
+          </div>
+        </div>
+
+        <!-- Editorial Detail Diptych (099.jpg & 100.jpg) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-10 pt-8 border-t border-champagne/25">
+          <figure
+            class="gallery-card group relative overflow-hidden rounded-2xl border border-champagne/40 aspect-[16/10] bg-forest/5 cursor-pointer shadow-gold-sm"
+            data-lightbox-trigger
+            data-photo="099.jpg"
+            data-caption="Lace &amp; Fairways — Where elegance meets the green"
+          >
+            <img
+              src="099.jpg"
+              data-photo="099.jpg"
+              alt="Wedding gown lace next to a golf club and ball on green turf"
+              class="gallery-img w-full h-full object-cover"
+              onerror="window.__handlePhotoFallback && window.__handlePhotoFallback(this, '099.jpg', 'Lace &amp; Fairways')"
+            />
+            <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-forest/80 via-forest/30 to-transparent px-5 py-4 text-left">
+              <span class="font-serif italic text-ivory/95 text-base tracking-wide">Lace &amp; Fairways</span>
+            </figcaption>
+          </figure>
+
+          <figure
+            class="gallery-card group relative overflow-hidden rounded-2xl border border-champagne/40 aspect-[16/10] bg-forest/5 cursor-pointer shadow-gold-sm"
+            data-lightbox-trigger
+            data-photo="100.jpg"
+            data-caption="Ready for Tee-Off — Stepping into our forever"
+          >
+            <img
+              src="100.jpg"
+              data-photo="100.jpg"
+              alt="Golf iron addressing a golf ball on the turf"
+              class="gallery-img w-full h-full object-cover"
+              onerror="window.__handlePhotoFallback && window.__handlePhotoFallback(this, '100.jpg', 'Ready for Tee-Off')"
+            />
+            <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-forest/80 via-forest/30 to-transparent px-5 py-4 text-left">
+              <span class="font-serif italic text-ivory/95 text-base tracking-wide">Ready for Tee-Off</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       2. COURSE DETAILS (4-CARD RESPONSIVE GRID)
+  ====================================================================== -->
+  <section id="details" class="py-20 sm:py-28 px-4 sm:px-6 bg-ivory">
+    <div class="max-w-6xl mx-auto">
+      <!-- Section Heading -->
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <p class="text-xs uppercase tracking-[0.3em] text-champagne-dark font-semibold mb-3">Essential Information</p>
+        <h2 class="font-display text-3xl sm:text-5xl text-forest font-medium mb-4">Course Details</h2>
+        <div class="gold-divider w-32 mx-auto mb-5"></div>
+        <p class="font-serif text-lg sm:text-xl text-forest/75">
+          Everything you need to know before arriving at the clubhouse.
+        </p>
+      </div>
+
+      <!-- 4-Card Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
+
+        <!-- Card 1: Date & Time -->
+        <div class="reveal bg-white rounded-2xl border border-champagne/40 p-7 text-center shadow-gold-sm flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-fairway/10 border border-champagne/50 flex items-center justify-center text-fairway">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <p class="text-[11px] uppercase tracking-[0.25em] text-champagne-dark font-semibold mb-2">When</p>
+            <h3 class="font-display text-2xl text-forest mb-3">Date &amp; Time</h3>
+            <p class="font-serif text-lg text-forest font-medium">Saturday, 17 July 2027</p>
+            <p class="text-sm text-forest/75 mt-1 mb-6">7:00 PM onwards</p>
+          </div>
+          <button
+            id="download-ics-btn"
+            type="button"
+            class="w-full py-3 px-4 rounded-xl border border-champagne text-forest hover:bg-fairway hover:text-ivory hover:border-fairway text-xs uppercase tracking-[0.18em] font-semibold transition-all duration-300"
+          >
+            Add to Calendar (.ics)
+          </button>
+        </div>
+
+        <!-- Card 2: Venue -->
+        <div class="reveal bg-white rounded-2xl border border-champagne/40 p-7 text-center shadow-gold-sm flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-fairway/10 border border-champagne/50 flex items-center justify-center text-fairway">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <p class="text-[11px] uppercase tracking-[0.25em] text-champagne-dark font-semibold mb-2">Where</p>
+            <h3 class="font-display text-2xl text-forest mb-3">The Venue</h3>
+            <p class="font-serif text-lg text-forest font-medium">Hidden Castle Golf Club</p>
+            <p class="text-sm text-forest/75 mt-1 mb-6 leading-relaxed">
+              Furama Riverfront<br />
+              405 Havelock Road #02-01<br />
+              Singapore 169633
+            </p>
+          </div>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Hidden+Castle+Golf+Club+Furama+Riverfront+405+Havelock+Road+Singapore+169633"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="block w-full py-3 px-4 rounded-xl border border-champagne text-forest hover:bg-fairway hover:text-ivory hover:border-fairway text-xs uppercase tracking-[0.18em] font-semibold transition-all duration-300"
+          >
+            Get Directions
+          </a>
+        </div>
+
+        <!-- Card 3: Dining & Drinks -->
+        <div class="reveal bg-white rounded-2xl border border-champagne/40 p-7 text-center shadow-gold-sm flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-fairway/10 border border-champagne/50 flex items-center justify-center text-fairway">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 15h16M6 15a6 6 0 0112 0M12 7v2M5 19h14" />
+              </svg>
+            </div>
+            <p class="text-[11px] uppercase tracking-[0.25em] text-champagne-dark font-semibold mb-2">Dining &amp; Bar</p>
+            <h3 class="font-display text-2xl text-forest mb-3">Halal Buffet</h3>
+            <p class="text-sm text-forest/80 leading-relaxed mb-4">
+              Enjoy a <strong class="text-forest font-semibold">Halal-certified buffet spread</strong> served free-and-easy all evening.
+            </p>
+            <p class="text-xs text-forest/70 leading-relaxed bg-parchment/80 rounded-xl p-3 border border-champagne/30">
+              Please note: <strong class="text-forest">Alcohol will be served</strong> at the bar alongside non-alcoholic beverages.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 4: Dress Code & Golf Attire -->
+        <div class="reveal bg-white rounded-2xl border border-champagne/40 p-7 text-center shadow-gold-sm flex flex-col justify-between">
+          <div>
+            <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-fairway/10 border border-champagne/50 flex items-center justify-center text-fairway">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+              </svg>
+            </div>
+            <p class="text-[11px] uppercase tracking-[0.25em] text-champagne-dark font-semibold mb-2">Attire</p>
+            <h3 class="font-display text-2xl text-forest mb-3">Semi-Formal</h3>
+            <p class="text-sm text-forest/80 leading-relaxed mb-4">
+              Since there is <strong class="text-forest font-semibold">golf involved</strong>, if you&rsquo;re interested in playing, we recommend <strong class="text-forest font-semibold">comfortable shoes</strong> and <strong class="text-forest font-semibold">attire that is not overly revealing</strong> so you can swing freely!
+            </p>
+          </div>
+          <!-- Recommended Dark Red & Green Palette Swatches -->
+          <div class="pt-3 border-t border-champagne/25">
+            <p class="text-[10px] uppercase tracking-[0.2em] text-champagne-dark font-semibold mb-2.5">
+              Dark Red &amp; Green Palette
+            </p>
+            <div class="flex items-center justify-center gap-2 mb-2">
+              <span class="w-6 h-6 rounded-full bg-[#5C1622] border-2 border-champagne/60 shadow-sm" title="Deep Burgundy (#5C1622)"></span>
+              <span class="w-6 h-6 rounded-full bg-[#7D1D2D] border-2 border-champagne/60 shadow-sm" title="Wine Red / Merlot (#7D1D2D)"></span>
+              <span class="w-6 h-6 rounded-full bg-forest border-2 border-champagne/60 shadow-sm" title="Forest Green (#0F291E)"></span>
+              <span class="w-6 h-6 rounded-full bg-fairway border-2 border-champagne/60 shadow-sm" title="Emerald Green (#1B4332)"></span>
+              <span class="w-6 h-6 rounded-full bg-champagne border-2 border-champagne/60 shadow-sm" title="Champagne Gold Accent (#C9A96E)"></span>
+            </div>
+            <p class="text-[11px] text-forest/65 leading-snug">
+              Burgundy, Wine Red, Forest &amp; Emerald Green (with Gold accents)
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       2.5. PRE-WEDDING GALLERY ("ON THE FAIRWAY")
+  ====================================================================== -->
+  <section id="gallery" class="py-20 sm:py-28 px-4 sm:px-6 bg-parchment border-t border-champagne/30">
+    <div class="max-w-6xl mx-auto">
+      <!-- Section Heading -->
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <p class="text-xs uppercase tracking-[0.3em] text-champagne-dark font-semibold mb-3">Our Moments</p>
+        <h2 class="font-display text-3xl sm:text-5xl text-forest font-medium mb-4">On the Fairway</h2>
+        <div class="gold-divider w-32 mx-auto mb-5"></div>
+        <p class="font-serif text-lg sm:text-xl text-forest/75">
+          A glimpse of our journey together&mdash;tap any photo to view it full screen.
+        </p>
+
+        <!-- Preview-Only Helper: Appears automatically only if local .jpg files are not yet beside the HTML -->
+        <div id="local-photo-helper" class="hidden mt-6 inline-flex flex-wrap items-center justify-center gap-3 px-5 py-3 rounded-2xl bg-white border border-champagne/50 shadow-gold-sm text-xs text-forest/80">
+          <span>Previewing without local image files? Select your 7 photos to preview them live:</span>
+          <label class="cursor-pointer px-4 py-1.5 rounded-full bg-fairway hover:bg-forest text-ivory font-medium uppercase tracking-wider transition-colors">
+            Load Local Photos
+            <input id="local-photo-input" type="file" accept="image/*" multiple class="hidden" />
+          </label>
+        </div>
+      </div>
+
+      <!-- Curated Editorial Bento Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-5 lg:gap-6">
+        <!-- Photo 1: 081.jpg (Featured Romantic Landscape) -->
+        <figure
+          class="reveal gallery-card md:col-span-7 relative overflow-hidden rounded-2xl border border-champagne/40 bg-white shadow-gold-sm cursor-pointer aspect-[4/3] md:aspect-auto md:min-h-[380px]"
+          data-lightbox-trigger
+          data-photo="081.jpg"
+          data-caption="A Hole-in-One Match — Shinee &amp; You Yi at the driving range"
+        >
+          <img
+            src="081.jpg"
+            data-photo="081.jpg"
+            alt="Shinee and You Yi smiling warmly together holding a golf club"
+            class="gallery-img w-full h-full object-cover object-center"
+            onerror="window.__handlePhotoFallback && window.__handlePhotoFallback(this, '081.jpg', 'A Hole-in-One Match')"
+          />
+          <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-forest/85 via-forest/35 to-transparent px-6 py-5">
+            <p class="text-[10px] uppercase tracking-[0.25em] text-champagne-light mb-0.5">01 &bull; Featured</p>
+            <p class="font-serif italic text-ivory text-lg">A Hole-in-One Match</p>
+          </figcaption>
+        </figure>
+
+        <!-- Photo 2: 111.jpg (Portrait Seated Together) -->
+        <figure
+          class="reveal gallery-card md:col-span-5 relative overflow-hidden rounded-2xl border border-champagne/40 bg-white shadow-gold-sm cursor-pointer aspect-[3/4] md:aspect-auto md:min-h-[380px]"
+          data-lightbox-trigger
+          data-photo="111.jpg"
+          data-caption="Between Rounds — Sharing smiles at the clubhouse"
+        >
+          <img
+            src="111.jpg"
+            data-photo="111.jpg"
+            alt="Shinee resting her hand on You Yi's shoulder as he smiles up at her"
+            class="gallery-img w-full h-full object-cover object-top"
+            onerror="window.__handlePhotoFallback && window.__handlePhotoFallback(this, '111.jpg', 'Between Rounds')"
+          />
+          <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-forest/85 via-forest/35 to-transparent px-6 py-5">
+            <p class="text-[10px] uppercase tracking-[0.25em] text-champagne-light mb-0.5">02 &bull; Portrait</p>
+            <p class="font-serif italic text-ivory text-lg">Between Rounds</p>
+          </figcaption>
+        </figure>
+
+        <!-- Photo 3: 107.jpg (Playful Wide Reaching Pose) -->
+        <figure
+          class="reveal gallery-card md:col-span-6 relative overflow-hidden rounded-2xl border border-champagne/40 bg-white shadow-gold-sm cursor-pointer aspect-[16/10]"
+          data-lightbox-trigger
+          data-photo="107.jpg"
+          data-caption="Reaching for Forever — Playful balance across the bays"
+        >
+          <img
+            src="107.jpg"
+            data-photo="107.jpg"
+            alt="Shinee and You Yi playfully reaching toward each other across the driving range divider"
+            class="gallery-img w-full h-full object-cover object-center"
+            onerror="window.__handlePhotoFallback && window.__handlePhotoFallback(this, '107.jpg', 'Reaching for Forever')"
+          />
+          <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-forest/85 via-forest/35 to-transparent px-6 py-5">
+            <p class="text-[10px] uppercase tracking-[0.25em] text-champagne-light mb-0.5">03 &bull; Playful</p>
+            <p class="font-serif italic text-ivory text-lg">Reaching for Forever</p>
+          </figcaption>
+        </figure>
+
+        <!-- Photo 4: 088.jpg (Playful Look Back at the Bays) -->
+        <figure
+          class="reveal gallery-card md:col-span-6 relative overflow-hidden rounded-2xl border border-champagne/40 bg-white shadow-gold-sm cursor-pointer aspect-[16/10]"
+          data-lightbox-trigger
+          data-photo="088.jpg"
+          data-caption="Eyes on the Prize — Coaching from the sidelines"
+        >
+          <img
+            src="088.jpg"
+            data-photo="088.jpg"
+            alt="You Yi glancing playfully back at Shinee standing by the golf bags"
+            class="gallery-img w-full h-full object-cover object-center"
+            onerror="window.__handlePhotoFallback && window.__handlePhotoFallback(this, '088.jpg', 'Eyes on the Prize')"
+          />
+          <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-forest/85 via-forest/35 to-transparent px-6 py-5">
+            <p class="text-[10px] uppercase tracking-[0.25em] text-champagne-light mb-0.5">04 &bull; Candid</p>
+            <p class="font-serif italic text-ivory text-lg">Eyes on the Prize</p>
+          </figcaption>
+        </figure>
+
+        <!-- Photo 5: 104.jpg (Full-Width Cinematic Twin Swing) -->
+        <figure
+          class="reveal gallery-card md:col-span-12 relative overflow-hidden rounded-2xl border border-champagne/40 bg-white shadow-gold-md cursor-pointer aspect-[16/9] sm:aspect-[21/9]"
+          data-lightbox-trigger
+          data-photo="104.jpg"
+          data-caption="Teeing Off Forever — Swinging in sync into our next chapter"
+        >
+          <img
+            src="104.jpg"
+            data-photo="104.jpg"
+            alt="Shinee and You Yi swinging golf clubs side by side down the driving range"
+            class="gallery-img w-full h-full object-cover object-center"
+            onerror="window.__handlePhotoFallback && window.__handlePhotoFallback(this, '104.jpg', 'Teeing Off Forever')"
+          />
+          <figcaption class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-forest/85 via-forest/30 to-transparent px-6 sm:px-8 py-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2">
+            <div>
+              <p class="text-[10px] uppercase tracking-[0.25em] text-champagne-light mb-0.5">05 &bull; Signature Shot</p>
+              <p class="font-serif italic text-ivory text-xl sm:text-2xl">Teeing Off Forever</p>
+            </div>
+            <span class="text-xs uppercase tracking-[0.2em] text-champagne-light/90">Click to Expand</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       3. EVENING ITINERARY ("THE SCORECARD")
+  ====================================================================== -->
+  <section id="scorecard" class="py-20 sm:py-28 px-4 sm:px-6 bg-ivory border-t border-champagne/30">
+    <div class="max-w-4xl mx-auto">
+      <!-- Section Heading -->
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <p class="text-xs uppercase tracking-[0.3em] text-champagne-dark font-semibold mb-3">Order of the Evening</p>
+        <h2 class="font-display text-3xl sm:text-5xl text-forest font-medium mb-4">The Scorecard</h2>
+        <div class="gold-divider w-32 mx-auto mb-5"></div>
+        <p class="font-serif text-lg sm:text-xl text-forest/75">
+          A relaxed flow for the night&mdash;eat, mingle, groove to our DJ, and swing at your own pace.
+        </p>
+      </div>
+
+      <!-- Vintage Scorecard Card -->
+      <div class="reveal bg-white rounded-3xl border border-champagne/50 shadow-gold-md overflow-hidden">
+        <!-- Scorecard Header -->
+        <div class="bg-forest text-ivory px-6 sm:px-10 py-6 border-b border-champagne/40 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.28em] text-champagne">Official Celebration Scorecard</p>
+            <h3 class="font-display text-2xl text-ivory mt-1">Hidden Castle Golf Club &bull; Furama Riverfront</h3>
+          </div>
+          <div class="text-xs uppercase tracking-[0.2em] text-champagne-light">
+            17 July 2027 &bull; Par 5 Evening
+          </div>
+        </div>
+
+        <!-- Scorecard Table -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-parchment/90 border-b border-champagne/35 text-[11px] uppercase tracking-[0.2em] text-forest/80">
+                <th class="py-4 px-6 font-semibold">Hole</th>
+                <th class="py-4 px-4 font-semibold">Time</th>
+                <th class="py-4 px-6 font-semibold">Highlight</th>
+                <th class="py-4 px-6 font-semibold hidden sm:table-cell">Par / Notes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-champagne/25 text-sm">
+              <tr class="hover:bg-ivory/70 transition-colors">
+                <td class="py-5 px-6 font-display text-lg text-champagne-dark font-semibold">01</td>
+                <td class="py-5 px-4 font-medium text-forest whitespace-nowrap">7:00 PM</td>
+                <td class="py-5 px-6">
+                  <p class="font-display text-lg text-forest">Arrival, Mingling &amp; Welcome Drinks</p>
+                  <p class="text-xs text-forest/70 sm:hidden mt-1">Grab a drink from the bar &amp; warm up your swing</p>
+                </td>
+                <td class="py-5 px-6 text-forest/75 hidden sm:table-cell">Grab a drink from the bar &amp; warm up your swing</td>
+              </tr>
+              <tr class="hover:bg-ivory/70 transition-colors">
+                <td class="py-5 px-6 font-display text-lg text-champagne-dark font-semibold">02</td>
+                <td class="py-5 px-4 font-medium text-forest whitespace-nowrap">7:30 PM</td>
+                <td class="py-5 px-6">
+                  <p class="font-display text-lg text-forest">Couple&rsquo;s March-In &amp; Toast</p>
+                  <p class="text-xs text-forest/70 sm:hidden mt-1">Welcome the newlyweds &amp; raise a glass together</p>
+                </td>
+                <td class="py-5 px-6 text-forest/75 hidden sm:table-cell">Welcome the newlyweds &amp; raise a glass together</td>
+              </tr>
+              <tr class="hover:bg-ivory/70 transition-colors">
+                <td class="py-5 px-6 font-display text-lg text-champagne-dark font-semibold">03</td>
+                <td class="py-5 px-4 font-medium text-forest whitespace-nowrap">7:45 PM</td>
+                <td class="py-5 px-6">
+                  <p class="font-display text-lg text-forest">Halal Buffet Opens, Screen Golf Kickoff &amp; Live DJ Set</p>
+                  <p class="text-xs text-forest/70 sm:hidden mt-1">Dine freely, tee off in the bays &amp; groove to our 2-hour DJ set</p>
+                </td>
+                <td class="py-5 px-6 text-forest/75 hidden sm:table-cell">Dine freely, tee off in the bays &amp; groove to our 2-hour DJ set</td>
+              </tr>
+              <tr class="hover:bg-ivory/70 transition-colors">
+                <td class="py-5 px-6 font-display text-lg text-champagne-dark font-semibold">04</td>
+                <td class="py-5 px-4 font-medium text-forest whitespace-nowrap">8:45 PM</td>
+                <td class="py-5 px-6">
+                  <p class="font-display text-lg text-forest">Friendly Screen Golf Challenges &amp; Photo Ops</p>
+                  <p class="text-xs text-forest/70 sm:hidden mt-1">Longest drive, closest-to-pin &amp; candid snaps</p>
+                </td>
+                <td class="py-5 px-6 text-forest/75 hidden sm:table-cell">Longest drive, closest-to-pin &amp; candid snaps</td>
+              </tr>
+              <tr class="hover:bg-ivory/70 transition-colors">
+                <td class="py-5 px-6 font-display text-lg text-champagne-dark font-semibold">05</td>
+                <td class="py-5 px-4 font-medium text-forest whitespace-nowrap">9:30 PM+</td>
+                <td class="py-5 px-6">
+                  <p class="font-display text-lg text-forest">19th Hole Social, Music &amp; Celebration</p>
+                  <p class="text-xs text-forest/70 sm:hidden mt-1">Keep the swings, drinks &amp; good vibes going</p>
+                </td>
+                <td class="py-5 px-6 text-forest/75 hidden sm:table-cell">Keep the swings, drinks &amp; good vibes going</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. RSVP & CLUBHOUSE GUESTBOOK
+  ====================================================================== -->
+  <section id="rsvp" class="py-20 sm:py-28 px-4 sm:px-6 bg-parchment border-t border-champagne/30">
+    <div class="max-w-4xl mx-auto">
+      <!-- RSVP Card (Linked to Google Form) -->
+      <div class="reveal bg-forest text-ivory rounded-3xl border border-champagne/50 shadow-gold-md p-8 sm:p-12 md:p-14 text-center relative overflow-hidden mb-16">
+        <div class="pointer-events-none absolute inset-3 border border-champagne/20 rounded-2xl"></div>
+        <div class="relative z-10 max-w-2xl mx-auto">
+          <p class="text-xs uppercase tracking-[0.3em] text-champagne font-semibold mb-3">Kindly Reply</p>
+          <h2 class="font-display text-3xl sm:text-5xl text-ivory font-medium mb-4">RSVP</h2>
+          <div class="gold-divider w-28 mx-auto mb-6"></div>
+          <p class="font-serif text-lg sm:text-xl text-ivory/85 leading-relaxed mb-4">
+            We would love to celebrate with you on the green! Please let us know if you&rsquo;ll be joining us by <strong class="text-champagne-light font-semibold">1st May 2027</strong>.
+          </p>
+          <p class="text-xs sm:text-sm text-ivory/70 mb-8">
+            Click below to submit your attendance, guest count, and screen golf interest via our official RSVP form.
+          </p>
+
+          <a
+            href="https://forms.gle/oXGQx4vPp1KKDdEU9"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-3 px-9 py-4 rounded-full bg-champagne hover:bg-champagne-light text-forest font-semibold text-xs sm:text-sm uppercase tracking-[0.22em] shadow-gold-md transition-all duration-300 hover:-translate-y-0.5"
+          >
+            <span>Open RSVP Form</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+
+          <p class="text-[11px] uppercase tracking-[0.2em] text-champagne/80 mt-6">
+            RSVP Deadline: 1st May 2027
+          </p>
+        </div>
+      </div>
+
+      <!-- Clubhouse Guestbook -->
+      <div id="guestbook" class="reveal scroll-mt-24">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p class="text-xs uppercase tracking-[0.3em] text-champagne-dark font-semibold mb-3">Wishes &amp; Notes</p>
+          <h2 class="font-display text-3xl sm:text-4xl text-forest font-medium mb-4">Clubhouse Guestbook</h2>
+          <div class="gold-divider w-28 mx-auto mb-4"></div>
+          <p class="font-serif text-lg text-forest/75">
+            Leave a warm wish or golf tip for the newlyweds!
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Guestbook Form -->
+          <form id="guestbook-form" class="lg:col-span-5 bg-white rounded-2xl border border-champagne/40 p-6 sm:p-7 shadow-gold-sm space-y-4">
+            <div>
+              <label for="gb-name" class="block text-xs uppercase tracking-[0.18em] text-forest/80 font-semibold mb-1.5">Your Name</label>
+              <input
+                id="gb-name"
+                type="text"
+                required
+                placeholder="e.g., Alex Tan"
+                class="w-full px-4 py-2.5 rounded-xl border border-champagne/40 bg-ivory/60 text-forest text-sm focus:outline-none focus:ring-2 focus:ring-champagne/60"
+              />
+            </div>
+            <div>
+              <label for="gb-message" class="block text-xs uppercase tracking-[0.18em] text-forest/80 font-semibold mb-1.5">Your Wish</label>
+              <textarea
+                id="gb-message"
+                rows="3"
+                required
+                placeholder="Write a note for Shinee &amp; You Yi..."
+                class="w-full px-4 py-2.5 rounded-xl border border-champagne/40 bg-ivory/60 text-forest text-sm focus:outline-none focus:ring-2 focus:ring-champagne/60 resize-none"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="w-full py-3 px-5 rounded-xl bg-fairway hover:bg-forest text-ivory text-xs uppercase tracking-[0.2em] font-semibold transition-colors"
+            >
+              Sign Guestbook
+            </button>
+            <p id="gb-status" class="hidden text-xs text-fairway font-medium text-center pt-1"></p>
+          </form>
+
+          <!-- Guestbook Entries List -->
+          <div id="guestbook-entries" class="lg:col-span-7 space-y-4">
+            <article class="bg-white rounded-2xl border border-champagne/35 p-5 shadow-gold-sm">
+              <p class="font-serif italic text-forest/90 text-lg leading-relaxed mb-2">
+                &ldquo;Wishing you both a lifetime of birdies, eagles, and endless happiness together. Can&rsquo;t wait to tee off with you on 17 July!&rdquo;
+              </p>
+              <p class="text-xs uppercase tracking-[0.2em] text-champagne-dark font-semibold">&mdash; The Wedding Crew</p>
+            </article>
+            <article class="bg-white rounded-2xl border border-champagne/35 p-5 shadow-gold-sm">
+              <p class="font-serif italic text-forest/90 text-lg leading-relaxed mb-2">
+                &ldquo;So excited for a relaxed golf social wedding! Already practicing my swing for the simulators.&rdquo;
+              </p>
+              <p class="text-xs uppercase tracking-[0.2em] text-champagne-dark font-semibold">&mdash; Rachel &amp; Marcus</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. FOOTER
+  ====================================================================== -->
+  <footer class="bg-forest text-ivory py-16 px-4 sm:px-6 border-t border-champagne/30 text-center">
+    <div class="max-w-3xl mx-auto flex flex-col items-center">
+      <!-- Gold Golf-Ball-Inspired Monogram Emblem -->
+      <div class="relative w-20 h-20 mb-6 flex items-center justify-center">
+        <svg class="absolute inset-0 w-full h-full" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="40" cy="40" r="37" stroke="#C9A96E" stroke-width="1.5" />
+          <circle cx="40" cy="40" r="32" stroke="#C9A96E" stroke-width="0.75" stroke-dasharray="3 4" />
+        </svg>
+        <span class="font-display text-2xl tracking-wider text-champagne">S &amp; Y</span>
+      </div>
+
+      <p class="font-display text-xl sm:text-2xl tracking-wide text-ivory mb-2">Shinee Lim &amp; Quek You Yi</p>
+      <p class="text-xs sm:text-sm uppercase tracking-[0.32em] text-champagne mb-3">17 . 07 . 2027</p>
+      <p class="font-serif text-base sm:text-lg text-ivory/80 mb-1">Hidden Castle Golf Club, Furama Riverfront</p>
+      <p class="text-xs text-ivory/60 mb-8">405 Havelock Road #02-01, Singapore 169633</p>
+
+      <div class="gold-divider w-24 mb-6"></div>
+      <p class="text-[11px] uppercase tracking-[0.2em] text-ivory/45">
+        Crafted with Love &bull; Teeing Off Forever
+      </p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       FULL-SCREEN PHOTO LIGHTBOX MODAL
+  ====================================================================== -->
+  <div
+    id="photo-lightbox"
+    class="fixed inset-0 z-[100] hidden bg-forest/95 backdrop-blur-md flex items-center justify-center p-4 sm:p-8"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Photo gallery lightbox"
+  >
+    <!-- Close Button -->
+    <button
+      id="lightbox-close"
+      type="button"
+      aria-label="Close photo viewer"
+      class="absolute top-4 right-4 sm:top-6 sm:right-6 w-11 h-11 rounded-full border border-champagne/50 bg-forest/80 text-champagne hover:bg-champagne hover:text-forest flex items-center justify-center transition-colors z-10"
+    >
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Prev Button -->
+    <button
+      id="lightbox-prev"
+      type="button"
+      aria-label="Previous photo"
+      class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full border border-champagne/50 bg-forest/80 text-champagne hover:bg-champagne hover:text-forest flex items-center justify-center transition-colors z-10"
+    >
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+      </svg>
+    </button>
+
+    <!-- Lightbox Image Container -->
+    <div class="max-w-5xl w-full flex flex-col items-center">
+      <img
+        id="lightbox-img"
+        src=""
+        alt=""
+        class="max-h-[78vh] w-auto max-w-full rounded-xl border border-champagne/40 shadow-2xl object-contain"
+      />
+      <p id="lightbox-caption" class="font-serif italic text-ivory/95 text-lg sm:text-xl mt-4 text-center px-4"></p>
+      <p id="lightbox-counter" class="text-[11px] uppercase tracking-[0.25em] text-champagne mt-1"></p>
+    </div>
+
+    <!-- Next Button -->
+    <button
+      id="lightbox-next"
+      type="button"
+      aria-label="Next photo"
+      class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full border border-champagne/50 bg-forest/80 text-champagne hover:bg-champagne hover:text-forest flex items-center justify-center transition-colors z-10"
+    >
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT: Countdown, .ics Download, Gallery Lightbox, Scroll Reveal
+  ====================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* -------------------------------------------------------------------
+         0. Graceful Photo Fallbacks & Live Local Photo Preview Loader
+      ------------------------------------------------------------------- */
+      const localPhotoHelper = document.getElementById('local-photo-helper');
+      const localPhotoInput = document.getElementById('local-photo-input');
+
+      window.__onLocalPhotoMissing = function () {
+        if (localPhotoHelper) {
+          localPhotoHelper.classList.remove('hidden');
+        }
+      };
+
+      window.__handlePhotoFallback = function (imgEl, filename, label) {
+        if (imgEl.dataset.fallbackApplied) return;
+        imgEl.dataset.fallbackApplied = 'true';
+        const encoded = encodeURIComponent(`${label} (${filename})`);
+        imgEl.src = `https://placehold.co/1200x800/1B4332/DFC798?text=${encoded}`;
+        window.__onLocalPhotoMissing();
+      };
+
+      // Allow selecting local .jpg files to preview them immediately inside the web preview
+      if (localPhotoInput) {
+        localPhotoInput.addEventListener('change', (e) => {
+          const files = Array.from(e.target.files || []);
+          files.forEach((file) => {
+            const objectUrl = URL.createObjectURL(file);
+            const matchingImgs = document.querySelectorAll(`img[data-photo="${CSS.escape(file.name)}"]`);
+            matchingImgs.forEach((img) => {
+              img.src = objectUrl;
+              img.style.opacity = '';
+              delete img.dataset.fallbackApplied;
+            });
+          });
+        });
+      }
+
+      /* -------------------------------------------------------------------
+         1. Mobile Navigation Toggle
+      ------------------------------------------------------------------- */
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+          });
+        });
+      }
+
+      /* -------------------------------------------------------------------
+         2. Live Countdown Timer to July 17, 2027, 19:00:00 (GMT+8)
+      ------------------------------------------------------------------- */
+      const targetTimestamp = new Date('2027-07-17T19:00:00+08:00').getTime();
+      const daysEl = document.getElementById('cd-days');
+      const hoursEl = document.getElementById('cd-hours');
+      const minutesEl = document.getElementById('cd-minutes');
+      const secondsEl = document.getElementById('cd-seconds');
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = targetTimestamp - now;
+
+        if (diff <= 0) {
+          daysEl.textContent = '00';
+          hoursEl.textContent = '00';
+          minutesEl.textContent = '00';
+          secondsEl.textContent = '00';
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / (1000 * 60)) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        daysEl.textContent = String(days).padStart(2, '0');
+        hoursEl.textContent = String(hours).padStart(2, '0');
+        minutesEl.textContent = String(minutes).padStart(2, '0');
+        secondsEl.textContent = String(seconds).padStart(2, '0');
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      /* -------------------------------------------------------------------
+         3. Add to Calendar (.ics file generator & download)
+      ------------------------------------------------------------------- */
+      const downloadIcsBtn = document.getElementById('download-ics-btn');
+      if (downloadIcsBtn) {
+        downloadIcsBtn.addEventListener('click', () => {
+          try {
+            // Event: 17 July 2027, 19:00 to 23:00 SGT (GMT+8) -> UTC: 11:00Z to 15:00Z
+            const icsContent = [
+              'BEGIN:VCALENDAR',
+              'VERSION:2.0',
+              'PRODID:-//Shinee & You Yi Wedding//EN',
+              'CALSCALE:GREGORIAN',
+              'METHOD:PUBLISH',
+              'BEGIN:VEVENT',
+              'DTSTART:20270717T110000Z',
+              'DTEND:20270717T150000Z',
+              'SUMMARY:Golf Social & Wedding Celebration: Shinee Lim & Quek You Yi',
+              'DESCRIPTION:Join us for a relaxed social gathering & screen golf wedding celebration! Food is buffet-style and Halal-certified (alcohol will also be served at the bar), plus a 2-hour live DJ set. Attire: Semi-Formal (Dark Red & Green palette — Burgundy, Wine Red, Forest & Emerald Green). If you plan to play golf, please wear comfortable shoes and attire that is not overly revealing.',
+              'LOCATION:Hidden Castle Golf Club, Furama Riverfront, 405 Havelock Road #02-01, Singapore 169633',
+              'END:VEVENT',
+              'END:VCALENDAR',
+            ].join('\r\n');
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'Shinee-and-YouYi-Wedding-2027.ics';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+          } catch (err) {
+            console.error('Calendar download failed:', err);
+          }
+        });
+      }
+
+      /* -------------------------------------------------------------------
+         4. Full-Screen Photo Gallery Lightbox
+      ------------------------------------------------------------------- */
+      const lightbox = document.getElementById('photo-lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const lightboxCounter = document.getElementById('lightbox-counter');
+      const lightboxClose = document.getElementById('lightbox-close');
+      const lightboxPrev = document.getElementById('lightbox-prev');
+      const lightboxNext = document.getElementById('lightbox-next');
+      const triggers = Array.from(document.querySelectorAll('[data-lightbox-trigger]'));
+
+      let currentIndex = 0;
+
+      function openLightbox(index) {
+        if (!lightbox || !triggers.length) return;
+        currentIndex = (index + triggers.length) % triggers.length;
+        const trigger = triggers[currentIndex];
+        const imgEl = trigger.querySelector('img');
+        const caption = trigger.getAttribute('data-caption') || '';
+
+        if (imgEl && lightboxImg) {
+          lightboxImg.src = imgEl.src;
+          lightboxImg.alt = imgEl.alt || caption;
+        }
+        if (lightboxCaption) lightboxCaption.textContent = caption;
+        if (lightboxCounter) lightboxCounter.textContent = `${currentIndex + 1} / ${triggers.length}`;
+
+        lightbox.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+      }
+
+      function closeLightbox() {
+        if (!lightbox) return;
+        lightbox.classList.add('hidden');
+        document.body.classList.remove('overflow-hidden');
+      }
+
+      triggers.forEach((trigger, idx) => {
+        trigger.addEventListener('click', () => openLightbox(idx));
+      });
+
+      if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+      if (lightboxPrev) lightboxPrev.addEventListener('click', () => openLightbox(currentIndex - 1));
+      if (lightboxNext) lightboxNext.addEventListener('click', () => openLightbox(currentIndex + 1));
+
+      if (lightbox) {
+        lightbox.addEventListener('click', (e) => {
+          if (e.target === lightbox) closeLightbox();
+        });
+      }
+
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox || lightbox.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') openLightbox(currentIndex - 1);
+        if (e.key === 'ArrowRight') openLightbox(currentIndex + 1);
+      });
+
+      /* -------------------------------------------------------------------
+         5. Interactive Clubhouse Guestbook
+      ------------------------------------------------------------------- */
+      const gbForm = document.getElementById('guestbook-form');
+      const gbName = document.getElementById('gb-name');
+      const gbMessage = document.getElementById('gb-message');
+      const gbEntries = document.getElementById('guestbook-entries');
+      const gbStatus = document.getElementById('gb-status');
+
+      if (gbForm && gbName && gbMessage && gbEntries) {
+        gbForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = gbName.value.trim();
+          const message = gbMessage.value.trim();
+          if (!name || !message) return;
+
+          const card = document.createElement('article');
+          card.className = 'bg-white rounded-2xl border border-champagne/50 p-5 shadow-gold-sm';
+
+          const quote = document.createElement('p');
+          quote.className = 'font-serif italic text-forest/90 text-lg leading-relaxed mb-2';
+          quote.textContent = `\u201C${message}\u201D`;
+
+          const author = document.createElement('p');
+          author.className = 'text-xs uppercase tracking-[0.2em] text-champagne-dark font-semibold';
+          author.textContent = `\u2014 ${name}`;
+
+          card.appendChild(quote);
+          card.appendChild(author);
+          gbEntries.prepend(card);
+
+          gbForm.reset();
+          if (gbStatus) {
+            gbStatus.textContent = 'Thank you for signing our Clubhouse Guestbook!';
+            gbStatus.classList.remove('hidden');
+            setTimeout(() => gbStatus.classList.add('hidden'), 4000);
+          }
+        });
+      }
+
+      /* -------------------------------------------------------------------
+         6. Scroll-Reveal Observer
+      ------------------------------------------------------------------- */
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+        revealEls.forEach((el) => observer.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('visible'));
+      }
+    })();
+  </script>
+</body>
+</html>
